@@ -1,0 +1,10 @@
+Log in to your HackerRank for Work account using your credentials.
+Go to the Tests tab. 
+Select the test you want to modify.
+Go to the Candidates tab.
+Select the checkbox next to the candidate(s) you want to accommodate time.
+Click More > Add Time Accommodation. 
+Enter the accommodation percentage in multiples of five.
+Click Save. A success message appears.
+
+Time accommodation can also be added before the invite has been sent. Please refer to this support article for the detailed steps : https://support.hackerrank.com/articles/4811403281-adding-extra-time-for-candidates
